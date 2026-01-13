@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Условия использования - Diamond-Exchange</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.8;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #1a5c45, #2d8659);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .back-button:hover {
+            background: linear-gradient(135deg, #2d8659, #10b981);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 100px 20px 60px;
+        }
+
+        .terms-header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .terms-header h1 {
+            font-family: 'Inter', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #ffffff, #22c55e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .terms-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            color: #9ca3af;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .terms-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terms-meta i {
+            color: #10b981;
+        }
+
+        .terms-content {
+            background: linear-gradient(135deg, rgba(26, 92, 69, 0.05), rgba(10, 61, 46, 0.1));
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 16px;
+            padding: 40px;
+        }
+
+        .terms-section {
+            margin-bottom: 40px;
+        }
+
+        .terms-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .terms-section h2 {
+            font-family: 'Inter', sans-serif;
+            font-size: 24px;
+            color: #22c55e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(16, 185, 129, 0.1);
+        }
+
+        .terms-section h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            color: #10b981;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .terms-section p {
+            color: #e5e7eb;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .terms-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .terms-section ul li {
+            color: #e5e7eb;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .terms-section ul li::before {
+            content: '•';
+            color: #10b981;
+            font-weight: bold;
+            font-size: 20px;
+            position: absolute;
+            left: 0;
+        }
+
+        .highlight {
+            background: rgba(16, 185, 129, 0.1);
+            padding: 20px;
+            border-left: 3px solid #10b981;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .support-link {
+            color: #22c55e;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .support-link:hover {
+            color: #10b981;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 80px 15px 40px;
+            }
+
+            .back-button {
+                top: 10px;
+                left: 10px;
+                padding: 10px 18px;
+                font-size: 14px;
+            }
+
+            .terms-header h1 {
+                font-size: 28px;
+            }
+
+            .terms-content {
+                padding: 25px 20px;
+            }
+
+            .terms-section h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-button">
+        <i class="fas fa-arrow-left"></i>
+        Вернуться назад
+    </a>
+
+    <div class="container">
+        <div class="terms-header">
+            <h1>ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ</h1>
+            <div class="terms-meta">
+                <span><i class="fas fa-calendar"></i> Редакция от 09.01.2026</span>
+                <span><i class="fas fa-map-marker-alt"></i> г. Москва</span>
+            </div>
+        </div>
+
+        <div class="terms-content">
+            <div class="highlight">
+                <p>Настоящее Пользовательское соглашение регулирует отношения по использованию криптообменного сервиса Diamond-Exchange между пользователем Сервиса и владельцем Сервиса.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>1. ТЕРМИНЫ И ОПРЕДЕЛЕНИЯ</h2>
+                <p><strong>1.1. Сервис</strong> — криптообменный бот в Telegram, предоставляющий возможность физическим лицам проводить операции с криптовалютой, включая её обмен и покупку/продажу.</p>
+                
+                <p><strong>1.2. Пользователь</strong> — лицо, которое полностью согласно с условиями данного соглашения и использует услуги Сервиса.</p>
+                
+                <p><strong>1.3. Платежная система</strong> — программный комплекс, который управляет электронными деньгами, цифровыми валютами и другими финансовыми обязательствами. Основные платежные системы: BTC, USDT (TRC20), СБП и другие.</p>
+                
+                <p><strong>1.4. Криптовалюта</strong> — цифровые активы, представленные в электронной форме.</p>
+                
+                <p><strong>1.5. Операции</strong> — действия по переводу цифровой валюты с одного счета на другой.</p>
+                
+                <p><strong>1.6. Заявка</strong> — конкретное намерение пользователя воспользоваться услугами обменника.</p>
+                
+                <p><strong>1.7. Курс обмена</strong> — отношение одной валюты к другой во время проведения операции обмена.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>2. СУТЬ СОГЛАШЕНИЯ</h2>
+                <p><strong>2.1.</strong> Сервис предоставляет пользователям следующие услуги:</p>
+                <ul>
+                    <li>Услуги по обмену криптовалюты</li>
+                    <li>Услуги по покупке/продаже криптовалюты</li>
+                    <li>Пополнение баланса и вывод средств</li>
+                </ul>
+                
+                <p><strong>2.2.</strong> Пользователь принимает условия соглашения, совершая следующие действия:</p>
+                <ul>
+                    <li>Регистрируется в боте</li>
+                    <li>Создает заявку на обмен</li>
+                    <li>Использует функционал бота</li>
+                </ul>
+                
+                <p><strong>2.3.</strong> Создавая заявку на обмен, Пользователь подтверждает свое согласие с правилами обмена и своим намерением воспользоваться услугами Сервиса на предложенных условиях.</p>
+                
+                <p><strong>2.4.</strong> Соглашение вступает в силу с момента регистрации Пользователя в боте.</p>
+                
+                <p><strong>2.5.</strong> Администрация оставляет за собой право вносить изменения в соглашение без обязательного уведомления Пользователя.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>3. СТОИМОСТЬ УСЛУГ</h2>
+                <p><strong>3.1.</strong> Все курсы обмена указаны в боте в разделе «Курсы».</p>
+                
+                <p><strong>3.2.</strong> Курс обмена формируется автоматически на основе текущих рыночных данных.</p>
+                
+                <p><strong>3.3.</strong> Комиссия Сервиса уже включена в отображаемый курс обмена.</p>
+                
+                <p><strong>3.4.</strong> Курс фиксируется в момент создания заявки на обмен.</p>
+                
+                <p><strong>3.5.</strong> Сервис оставляет за собой право изменять курсы обмена без предварительного уведомления.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>4. ПОРЯДОК ОБМЕНА</h2>
+                <p><strong>4.1.</strong> Для совершения обмена необходимо:</p>
+                <ul>
+                    <li>Пополнить счет на указанные реквизиты через кнопку «Пополнение»</li>
+                    <li>Нажать «Обмен» и ввести все данные для совершения операции</li>
+                    <li>Подтвердить заявку и дождаться одобрения администратором</li>
+                    <li>Написать на указанный Telegram-аккаунт и подтвердить получение средств</li>
+                    <li>После завершения баланс изменится автоматически</li>
+                </ul>
+                
+                <p><strong>4.2.</strong> Время обработки заявки происходит в рабочее время (9:00-23:00).</p>
+                
+                <p><strong>4.3.</strong> Заявки, созданные вне рабочего времени, обрабатываются с начала следующего рабочего дня.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>5. ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</h2>
+                <p><strong>5.1.</strong> Сервис запрашивает личные данные Пользователя только для проведения операций обмена. Все данные хранятся в зашифрованной форме.</p>
+                
+                <p><strong>5.2.</strong> Сервис гарантирует нераспространение персональных данных третьим лицам.</p>
+                
+                <p><strong>5.3.</strong> Все операции осуществляются через защищенные каналы Telegram.</p>
+                
+                <p><strong>5.4.</strong> Данные пользователей хранятся в базе в течение 3 лет с момента последней операции.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>6. ПРАВА И ОБЯЗАННОСТИ СТОРОН</h2>
+                <p><strong>6.1.</strong> Пользователь обязуется:</p>
+                <ul>
+                    <li>Предоставлять достоверную информацию при создании заявок</li>
+                    <li>Указывать корректные реквизиты для получения средств</li>
+                    <li>Не использовать Сервис в противозаконных целях</li>
+                    <li>Соблюдать условия настоящего Соглашения</li>
+                </ul>
+                
+                <p><strong>6.2.</strong> Администрация обязуется:</p>
+                <ul>
+                    <li>Обрабатывать заявки в установленные сроки</li>
+                    <li>Обеспечивать конфиденциальность данных Пользователя</li>
+                    <li>Предоставлять поддержку по всем вопросам работы Сервиса</li>
+                </ul>
+                
+                <p><strong>6.3.</strong> Администрация имеет право:</p>
+                <ul>
+                    <li>Отказать в обработке заявки без объяснения причин</li>
+                    <li>Заблокировать аккаунт Пользователя при нарушении условий</li>
+                    <li>Изменять условия Соглашения в одностороннем порядке</li>
+                </ul>
+            </div>
+
+            <div class="terms-section">
+                <h2>7. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ</h2>
+                <p><strong>7.1.</strong> Сервис предоставляет услуги «как есть» без дополнительных гарантий.</p>
+                
+                <p><strong>7.2.</strong> Сервис не несет ответственности за:</p>
+                <ul>
+                    <li>Временную недоступность бота или задержки в обработке</li>
+                    <li>Убытки, возникшие вследствие ошибок Пользователя</li>
+                    <li>Ошибки при указании реквизитов получателя</li>
+                    <li>Задержки со стороны платежных систем</li>
+                </ul>
+                
+                <p><strong>7.3.</strong> Если Пользователь указал неверные реквизиты, он обязан предоставить правильные в течение 3 месяцев. По истечении этого срока средства переходят в распоряжение Сервиса.</p>
+                
+                <p><strong>7.4.</strong> Неиспользованные средства на балансе в течение 3 месяцев переходят в распоряжение Сервиса.</p>
+                
+                <p><strong>7.5.</strong> Форс-мажорные обстоятельства освобождают Стороны от ответственности.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>8. УРЕГУЛИРОВАНИЕ СПОРОВ</h2>
+                <p><strong>8.1.</strong> Все разногласия решаются путем переговоров между Администрацией и Пользователем.</p>
+                
+                <p><strong>8.2.</strong> Претензии принимаются в электронной форме через Telegram-поддержку: <a href="https://t.me/diaamond_support" target="_blank" class="support-link">@diaamond_support</a></p>
+                
+                <p><strong>8.3.</strong> Срок рассмотрения претензии — до 7 рабочих дней.</p>
+                
+                <p><strong>8.4.</strong> При невозможности урегулирования спора переговорами, спор подлежит разрешению в соответствии с действующим законодательством РФ.</p>
+            </div>
+
+            <div class="terms-section">
+                <h2>9. ЗАВЕРШАЮЩИЕ ПОЛОЖЕНИЯ</h2>
+                <p><strong>9.1.</strong> Администрация имеет право отправлять уведомления о статусе операций на Telegram-аккаунт Пользователя.</p>
+                
+                <p><strong>9.2.</strong> Вся информация в боте является собственностью Сервиса и защищена авторским правом.</p>
+                
+                <p><strong>9.3.</strong> Принимая Соглашение, Пользователь дает согласие на обработку персональных данных, включая их сбор, систематизацию, хранение, уточнение, использование и уничтожение.</p>
+                
+                <p><strong>9.4.</strong> Пользователь подтверждает, что ознакомился со всеми условиями Соглашения и безоговорочно принимает их.</p>
+                
+                <p><strong>9.5.</strong> При несогласии с условиями Соглашения Пользователь не имеет права использовать Сервис.</p>
+                
+                <p><strong>9.6.</strong> Соглашение может быть изменено Администрацией в любое время. Новая редакция вступает в силу с момента её публикации.</p>
+                
+                <p><strong>9.7.</strong> Продолжение использования Сервиса после внесения изменений означает согласие с новой редакцией Соглашения.</p>
+            </div>
+
+            <div class="highlight">
+                <p><strong>Дата вступления в силу:</strong> 09.01.2026</p>
+                <p><strong>Место:</strong> г. Москва, Российская Федерация</p>
+                <p><strong>Поддержка:</strong> <a href="https://t.me/diaamond_support" target="_blank" class="support-link">@diaamond_support</a></p>
+                <p style="margin-top: 20px; font-weight: 600;">Используя Сервис, вы автоматически соглашаетесь со всеми условиями данного Соглашения.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

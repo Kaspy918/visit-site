@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diamond-Exchange - быстрый и безопасный обмен криптовалюты. BTC, USDT TRC-20 по выгодным курсам">
+    <title>Diamond-Exchange - Обмен криптовалюты</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-gem"></i>
+                    <span>Diamond-Exchange</span>
+                </div>
+                
+                <nav class="nav" id="nav">
+                    <a href="#home" class="nav-link">Главная</a>
+                    <a href="#rates" class="nav-link">Курсы</a>
+                    <a href="#how-to" class="nav-link">Как обменять</a>
+                    <a href="#support" class="nav-link">Поддержка</a>
+                </nav>
+                
+                <div class="header-right">
+                    <a href="https://t.me/excryptoqqq_bot" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-telegram"></i>
+                        Перейти в бота
+                    </a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-slide-up">
+                    Быстрый и безопасный обмен криптовалюты
+                </h1>
+                <p class="hero-subtitle animate-slide-up delay-1">
+                    Обменивайте USDT TRC-20, BTC безопасно и быстро!
+                </p>
+                <a href="https://t.me/excryptoqqq_bot" target="_blank" class="btn btn-large btn-glow animate-slide-up delay-2">
+                    <i class="fas fa-rocket"></i>
+                    Начать обмен
+                </a>
+                <div class="hero-stats animate-fade-in delay-3">
+                    <div class="stat-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>1000+ обменов</span>
+                    </div>
+                    <div class="stat-divider">|</div>
+                    <div class="stat-item">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 поддержка</span>
+                    </div>
+                    <div class="stat-divider">|</div>
+                    <div class="stat-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Средняя скорость: 5 минут</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rates Section -->
+    <section class="rates" id="rates">
+        <div class="container">
+            <h2 class="section-title">Актуальные курсы</h2>
+            <p class="section-subtitle">Курсы обновляются в реальном времени</p>
+            
+            <div class="rates-grid">
+                <!-- BTC/RUB -->
+                <div class="rate-card">
+                    <div class="rate-card-header">
+                        <div class="rate-icon btc">
+                            <i class="fab fa-bitcoin"></i>
+                        </div>
+                        <div class="rate-info">
+                            <h3>Bitcoin</h3>
+                            <span class="rate-pair">BTC/RUB</span>
+                        </div>
+                    </div>
+                    <div class="rate-price">
+                        <span class="price" id="btc-price">₽5,847,320</span>
+                        <span class="change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            +2.4%
+                        </span>
+                    </div>
+                </div>
+
+                <!-- USDT TRC-20/RUB -->
+                <div class="rate-card">
+                    <div class="rate-card-header">
+                        <div class="rate-icon usdt">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="rate-info">
+                            <h3>USDT TRC-20</h3>
+                            <span class="rate-pair">USDT/RUB</span>
+                        </div>
+                    </div>
+                    <div class="rate-price">
+                        <span class="price" id="usdt-price">₽98.50</span>
+                        <span class="change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            +0.8%
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Быстро</h3>
+                    <p>Обмен за 5-60 минут</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Безопасно</h3>
+                    <p>Шифрование и защита данных</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Выгодно</h3>
+                    <p>Отличные курсы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How To Section -->
+    <section class="how-to" id="how-to">
+        <div class="container">
+            <button class="how-to-toggle" id="howToToggle">
+                <span>📖 Как сделать обмен?</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            
+            <div class="how-to-content" id="howToContent">
+                <div class="steps-grid">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h4>Перейдите в бота</h4>
+                        <p>Нажмите "Перейти в бота" или перейдите @excryptoqqq_bot</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h4>Зарегистрируйтесь</h4>
+                        <p>Зарегистрируйтесь и войдите в личный кабинет</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h4>Пополните счет</h4>
+                        <p>Пополните счет в удобной для Вас криптовалюте</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h4>Выберите обмен</h4>
+                        <p>Нажмите "💱 Обмен" и выберите направление обмена</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <h4>Укажите детали</h4>
+                        <p>Введите сумму и реквизиты для получения</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">6</div>
+                        <h4>Получите средства</h4>
+                        <p>Дождитесь подтверждения и получите средства</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supported Currencies -->
+    <section class="currencies">
+        <div class="container">
+            <h2 class="section-title">Поддерживаемые валюты</h2>
+            
+            <div class="currencies-grid">
+                <div class="currency-item">
+                    <div class="currency-icon btc">
+                        <i class="fab fa-bitcoin"></i>
+                    </div>
+                    <span>Bitcoin</span>
+                </div>
+                
+                <div class="currency-item">
+                    <div class="currency-icon usdt">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <span>USDT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support" id="support">
+        <div class="container">
+            <div class="support-content">
+                <h2>Нужна помощь?</h2>
+                <p class="support-description">Наша команда поддержки готова помочь вам 24/7</p>
+                
+                <div class="support-info">
+                    <div class="support-item">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <span class="label">Telegram поддержка</span>
+                            <a href="https://t.me/diaamond_support" target="_blank">@diaamond_support</a>
+                        </div>
+                    </div>
+                    
+                    <div class="support-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <span class="label">Время работы</span>
+                            <span>24/7 онлайн</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="https://t.me/diaamond_support" target="_blank" class="btn btn-primary btn-large">
+                    <i class="fab fa-telegram"></i>
+                    Связаться с поддержкой
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>Diamond-Exchange</span>
+                    </div>
+                    <p>© 2026 Diamond-Exchange. Все права защищены</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <a href="terms.html">Условия использования</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <a href="https://t.me/excryptoqqq_bot" target="_blank">
+                        <i class="fab fa-telegram"></i>
+                        Telegram канал
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
